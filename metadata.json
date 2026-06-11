@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot",
+  "description": "AI LinkedIn Job Auditor featuring Apify web scraping integration, Gemini-powered profile matching and automated resume tailoring, Google Workspace synchronization, and secure Saudi Arabia-compliant Tap Payments checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
